@@ -13,7 +13,7 @@ const memeChuck = document.querySelector('#meme')
 
 memeChuck.innerHTML = 
 `
-<img width = "70px" src=${dados.results[0].picture.large}></img>
+<img src=${dados.results[0].picture.medium}></img>
 <li>Nome: ${dados.results[0].name.first}</li>
 <li>Idade: ${dados.results[0].registered.age}</li>
 <li>País: ${dados.results[0].location.country}</li>
