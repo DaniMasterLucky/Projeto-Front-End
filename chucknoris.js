@@ -22,3 +22,23 @@ memeChuck.innerHTML =
 <li>Endereço: ${dados.results[0].location.street.name}, ${dados.results[0].location.street.number}</li>
 `
 }
+
+
+function addSuggestion() {
+    const suggestionInput = document.getElementById("suggestionInput");
+    const suggestionsList = document.getElementById("suggestionsList");
+    const suggestion = suggestionInput.value.trim();
+
+    if (suggestion !== "") {
+        const li = document.createElement("li");
+        li.innerText = suggestion;
+        suggestionsList.appendChild(li);
+        suggestionInput.value = "";
+    }
+}
+
+function clearSuggestions() {
+    const suggestionsList = document.getElementById("suggestionsList");
+    suggestionsList.innerHTML = "";
+}
+    
